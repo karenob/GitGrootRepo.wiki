@@ -7,7 +7,6 @@ Website Requirements:
 		○ Stretch goal would be text message with same link
 	• Provide ability to delete AWS/Azure instance by approver, requestor
 
-
 	1. Matt - lambda for Azure
 	2. Robert - lambda for AWS
 	3. Reid - step functions

@@ -1,7 +1,7 @@
 Welcome to the GitGrootRepo wiki!
 
 Website Requirements:
-	* Create new instance AWS
+       * Create new instance AWS
        * Create new instance Azure
        * For both, send out approval message via email to setup with link
 		* Stretch goal would be text message with same link

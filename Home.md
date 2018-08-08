@@ -26,3 +26,7 @@ Approver email - include 2 links:
 1. Complete request 
 1. Deny request
 
+ARN - Amazon resource name
+Step functions will be used
+
+Reid to look into whether we can use HTTPS

@@ -15,3 +15,14 @@ Website Requirements:
 		b. Configuration page
 		c. List of servers setup page
 
+FLOW:
+Initial page - (no login) request server
+Request server page - specify details - dropdowns, AWS/Azure, etc.  Click Submit, then
+* Email sent to requester 
+* Email sent to approver
+
+Requester email - include a "withdraw" link (optional)
+Approver email - include 2 links:
+1. Complete request 
+1. Deny request
+
